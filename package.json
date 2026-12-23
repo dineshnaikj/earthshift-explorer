@@ -1,0 +1,13 @@
+{
+  "name": "earthshift-explorer",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Three Lake Mead investigations about what satellite signals can tell us.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/explorer.test.mjs",
+    "preview": "python3 -m http.server 4173 --bind 127.0.0.1 --directory public",
+    "build": "python3 scripts/release.py",
+    "verify": "python3 scripts/release.py --verify-m3"
+  }
+}

@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Preserve the exact bytes in the deployed browser bundle on every platform.
+/public/* -text
